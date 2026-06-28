@@ -1,0 +1,91 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body{
+  font-family: sans-serif;
+  display: flex;
+  justify-content: center;
+  height: 100vh;
+  background:linear-gradient(135deg, #0f172a, #1e3a8a);
+}
+.todo{
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 75vw;
+  padding: 10px;
+  margin: 10px;
+  border-radius: 8px;
+}
+.input-box{
+  padding: 4px;
+  width: 60vw;
+}
+.inputVal{
+  width: 85%;
+  padding: 8px;
+  border-radius: 10px 0px 0px 10px;
+  border: 1px solid grey;
+  outline: none;
+}
+.add{
+  width: 15%;
+  padding: 8px;
+  border-radius: 0px 10px 10px 0px;
+  background-color: rgb(253, 86, 25);
+  border: 1px solid orangered;
+  color: white;
+  cursor: pointer;
+}
+.add:hover{
+  background-color: orangered;
+}
+.border-line{
+  height: 2px;
+  width: 65vw;
+  background-color: rgb(216, 14, 14);
+  margin: 10px;
+}
+.task-list{
+  display: flex;
+  flex-direction: column;
+  list-style: none;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+.task{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 4px;
+  width: 60vw;
+}
+.complete{
+  background:rgb(10, 188, 10);
+  padding: 8px;
+  border-radius: 6px;
+  margin: 4px;
+  border: none;
+  cursor: pointer;
+  color: white;
+}
+.complete:hover{
+  background-color: rgb(11, 114, 11);
+}
+.delete{
+  background:rgba(233, 21, 6, 0.933);
+  padding: 8px;
+  border-radius: 6px;
+  margin: 4px;
+  border: none;
+  cursor: pointer;
+  color: white;
+}
+.delete:hover{
+  background-color: rgb(169, 11, 11);
+}
