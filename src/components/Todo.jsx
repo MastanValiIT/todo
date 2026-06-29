@@ -58,7 +58,7 @@ const Todo = () => {
                     return(
                         <li key={index} className='task'>
                             <span style={styleCompleteTask(ele.completed)}>{ele.text}</span>
-                        <div>
+                        <div className='buttons'>
                             <button className='complete' onClick={()=>completeTask(index)}>
                                 {ele.completed ? "None" : "Complete"}
                             </button>

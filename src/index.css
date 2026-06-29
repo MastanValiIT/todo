@@ -3,15 +3,19 @@
   padding: 0;
   box-sizing: border-box;
 }
+:root{
+  color-scheme: light dark;
+}
 body{
   font-family: sans-serif;
   display: flex;
   justify-content: center;
   height: 100vh;
-  background:linear-gradient(135deg, #0f172a, #1e3a8a);
+  background:light-dark(#fff,#444);
+  color: light-dark(#444,#fff);
 }
 .todo{
-  background-color: white;
+  color-scheme: light dark;
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -20,6 +24,7 @@ body{
   padding: 10px;
   margin: 10px;
   border-radius: 8px;
+  box-shadow: 1px 1px 4px 1px rgba(52, 51, 51, 0.858);
 }
 .input-box{
   padding: 4px;
@@ -63,11 +68,22 @@ body{
   justify-content: space-between;
   align-items: center;
   padding: 4px;
-  width: 60vw;
+  width: 65vw;
+}
+span{
+  width: 32vw;
+  white-space: normal;
+  overflow-wrap: break-word;
+}
+.buttons{
+  display: flex;
+  justify-content:center;
+  width: 25vw;
+  margin-left: 10%;
 }
 .complete{
   background:rgb(10, 188, 10);
-  padding: 8px;
+  padding: 5%;
   border-radius: 6px;
   margin: 4px;
   border: none;
@@ -79,7 +95,7 @@ body{
 }
 .delete{
   background:rgba(233, 21, 6, 0.933);
-  padding: 8px;
+  padding: 5%;
   border-radius: 6px;
   margin: 4px;
   border: none;
